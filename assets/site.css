@@ -273,6 +273,10 @@
     text-decoration: underline; text-underline-offset: 8px; overflow-wrap: anywhere;
   }
   .mail:hover { color: var(--orange); }
+  .foot-social { display: flex; justify-content: center; gap: 14px; margin-top: 34px; }
+  .foot-social a { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; border: 1px solid #3a3a3a; color: var(--white); transition: background .2s ease, color .2s ease, border-color .2s ease; }
+  .foot-social a:hover { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+  .foot-social svg { width: 20px; height: 20px; }
   .foot-nav { display: flex; justify-content: center; gap: 30px; list-style: none; margin: 56px 0 26px; font-size: 0.88rem; flex-wrap: wrap; }
   .foot-nav a:hover { color: var(--orange); }
   .foot-bottom { border-top: 1px solid #2d2d2d; padding-top: 22px; color: #9c988f; font-size: 0.8rem; text-align: center; }
